@@ -5,29 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="keywords" content="YouTube approved channels, YouTube for kids, parent approved YouTube, YouTube parental controls, safe YouTube app, only approved content, kids YouTube app, family YouTube app, watch approved channels only, block YouTube channels">
-  <meta property="og:title" content="Visor – YouTube, Filtered by You" />
-  <meta property="og:description" content="Create a safe YouTube experience. Approve channels, filter content, and let your kids explore only what you trust." />
   <title>Visor | Kid-Safe YouTube: Only Channels You Approve</title>
   <meta name="author" content="Visor App">
   <meta name="apple-itunes-app" content="app-id=6744246412">
   
-  <!-- X Tags -->
-  <meta name="twitter:title" content="Visor – YouTube, Filtered by You">
-  <meta name="twitter:description" content="Approve channels and keep your kids’ YouTube experience safe, ad-free, and family-approved.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="assets/hero-alt.webp?v=1">
-  <meta name="twitter:site" content="@YourTwitterHandle">
-  
   <!-- Meta Tags -->
-  <meta name="description" content="Kids watch YouTube from channels you approve. No Shorts, no ads, and a Week in Review of what they watched.">
-  <!-- Open Graph / Facebook Tags -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://gotvisor.com" />
-  <meta property="og:image" content="assets/hero-alt.webp?v=1" />
+  <meta name="description" content="A YouTube Kids alternative for iPhone and iPad. Kids watch only the channels you approve, and you get a weekly recap of what they watched.">
   <link rel="canonical" href="https://gotvisor.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Visor">
+  <meta property="og:url" content="https://gotvisor.com/">
+  <meta property="og:title" content="Visor | Kid-Safe YouTube: Only Channels You Approve">
+  <meta property="og:description" content="A YouTube Kids alternative for iPhone and iPad. Kids watch only the channels you approve, and you get a weekly recap of what they watched.">
+  <meta property="og:image" content="https://gotvisor.com/assets/hero-alt.webp">
+  <meta property="og:image:width" content="527">
+  <meta property="og:image:height" content="532">
+  <meta property="og:image:alt" content="Visor play button surrounded by colorful icons for learning and play">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Visor | Kid-Safe YouTube: Only Channels You Approve">
+  <meta name="twitter:description" content="A YouTube Kids alternative for iPhone and iPad. Kids watch only the channels you approve, and you get a weekly recap of what they watched.">
+  <meta name="twitter:image" content="https://gotvisor.com/assets/hero-alt.webp">
+  <meta name="twitter:image:alt" content="Visor play button surrounded by colorful icons for learning and play">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="main.css">
+  <script src="homepage-media.js" defer></script>
   <link rel="icon" href="assets/favicon.ico" sizes="32x32" type="image/x-icon">
 
   <!-- GA and click-listener -->
@@ -65,10 +67,6 @@
     fbq('init', '846563731663131');
     fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none" alt="px"
-    src="https://www.facebook.com/tr?id=846563731663131&ev=PageView&noscript=1"
-    />
-  </noscript>
   
   <!-- Structured Data (JSON-LD) for SEO -->
   <script type="application/ld+json">
@@ -91,7 +89,8 @@
           "description": "Free download with optional in-app subscription."
         },
         "publisher": {
-          "@id": "https://gotvisor.com/#organization"
+          "@type": "Organization",
+          "name": "Rainbox Studio"
         }
       },
       {
@@ -99,6 +98,7 @@
         "@id": "https://gotvisor.com/#organization",
         "name": "Visor",
         "url": "https://gotvisor.com/",
+        "logo": "https://gotvisor.com/assets/logo.webp",
         "sameAs": [
           "https://x.com/visor4kids",
           "https://www.instagram.com/gotvisor/"
@@ -109,9 +109,12 @@
   </script>
 </head>
 <body>
+  <noscript>
+    <img src="https://www.facebook.com/tr?id=846563731663131&amp;ev=PageView&amp;noscript=1" width="1" height="1" alt="" style="display: none">
+  </noscript>
   <!-- Logo -->
   <a href="/" class="floating-brand">
-    <img src="assets/logo.webp?v=1" alt="Visor Logo">
+    <img src="assets/logo.webp?v=1" width="133" height="141" alt="">
     <span>visor</span>
   </a>
 
@@ -123,7 +126,7 @@
         Finally, a better
         <span class="sticker-anchor">way
           <span class="hero-sticker2">
-            <img src="assets/sticker2.webp" alt="">
+            <img src="assets/sticker2.webp" width="464" height="218" alt="">
           </span>
         </span>
         <span class="visually-hidden">for kids</span>
@@ -135,8 +138,8 @@
     <div class="hero-visual-wrapper">
       <div class="hero-visual">
         <picture>
-          <source media="(max-width: 576px)" srcset="assets/hero-1-mobile.webp">
-          <img src="assets/hero-1.webp" alt="Explore view on iPad and dashboard on iPhone">
+          <source media="(max-width: 576px)" srcset="assets/hero-1-mobile.webp" width="784" height="773">
+          <img src="assets/hero-1.webp" width="1279" height="900" fetchpriority="high" alt="Approved videos on an iPad and the Visor parent dashboard on an iPhone">
         </picture>
       </div>
     </div>
@@ -154,12 +157,14 @@
 
     <a
       class="appstore-link" href="https://apps.apple.com/app/id6744246412" data-location="hero_CTA">
-      <img src="assets/appstore-xmas.svg" alt="Download on the App Store" class="appstore-badge">
+      <img src="assets/appstore-xmas.png" width="644" height="179" alt="Download on the App Store" class="appstore-badge">
     </a>
 
     <div class="trusted-by mt-1 mb-8">
       <strong>1 week free ·</strong> $1.99/mo or just $14.99/year
     </div>
+    </div>
+  </section>
 
     <!-- Channel Requests Section -->
     <section class="feature-section container-fluid px-3 px-md-5 reveal">
@@ -176,12 +181,13 @@
               They request, you approve
             </div>
 
-            <h3 class="feature-title">
+            <h2 class="feature-title">
               YouTube, without the worry
-            </h3>
+            </h2>
 
             <p class="feature-text">
               Visor gives your kiddos the freedom to watch, without you having to constantly hover over their shoulder.
+              <a href="/faq#faqHeading2">See how channel requests work</a>.
             </p>
 
           </div>
@@ -194,11 +200,11 @@
             They request, you approve
           </div>
 
-          <div class="gif-player" data-duration="2100">
-            <img src="assets/allowchannel-preview.webp" data-preview="assets/allowchannel-preview.webp" data-gif="assets/allowchannel.gif" alt="Parent approving a channel from the Dashboard" class="demo-gif gif-image">
+          <div class="gif-player" data-gif="assets/allowchannel.gif" data-duration="2100">
+            <img src="assets/allowchannel-preview.jpg" width="720" height="1475" alt="Parent approving a channel from the Dashboard" class="demo-gif gif-image">
 
             <button class="gif-trigger" type="button" aria-label="Try approving a channel">
-              <img src="assets/tryme.webp" alt="try me" class="gif-trigger-cue tryme-icon">
+              <img src="assets/tryme.webp" width="502" height="502" alt="" class="gif-trigger-cue tryme-icon">
             </button>
           </div>
           <div class="small text-muted mt-2">
@@ -216,17 +222,17 @@
         <!-- Image -->
         <div class="col-12 col-md-4 text-center">
           <img
-            src="assets/latestview.webp?v=1"
-            alt="Kid browsing approved channels in Visor app"
+            src="assets/latestview.webp?v=1" width="733" height="1438" loading="lazy"
+            alt="Visor’s approved channels and video feed on an iPhone"
             class="explore-image"
           >
         </div>
 
         <div class="col-12 col-md-4 d-flex justify-content-start">
           <div class="feature-copy feature-copy-right">
-            <h3 class="feature-title">
+            <h2 class="feature-title">
               A safe space for all their faves
-            </h3>
+            </h2>
 
             <!-- Desktop/tablet copy -->
             <p class="feature-text d-none d-md-block">
@@ -244,8 +250,6 @@
       </div>
     </section>
 
-  </section>
-
   <!-- Week in Review Section -->
   <section class="feature-section container-fluid px-3 px-md-5 reveal">
     <div class="row align-items-center justify-content-center g-4">
@@ -259,9 +263,9 @@
             Week in Review
           </div>
 
-          <h3 class="feature-title">
+          <h2 class="feature-title">
             Know what they watched
-          </h3>
+          </h2>
 
           <p class="feature-text">
             Every week, Visor gives you a simple report of their YouTube activity - catch up on what they watched and for how long.
@@ -278,11 +282,9 @@
           Week in Review
         </div>
 
-        <div class="gif-player" data-duration="3000">
+        <div class="gif-player" data-gif="assets/weekinreview.gif" data-duration="3000">
           <img
-            src="assets/weekinreview-preview.webp"
-            data-preview="assets/weekinreview-preview.webp"
-            data-gif="assets/weekinreview.gif"
+            src="assets/weekinreview-preview.webp?v=2" width="720" height="1475"
             alt="Visor Week in Review showing a family's weekly YouTube activity"
             class="demo-gif gif-image"
           >
@@ -293,8 +295,8 @@
             aria-label="Play Week in Review demo"
           >
             <img
-              src="assets/playgif.webp"
-              alt="play gif"
+              src="assets/playgif.webp" width="119" height="119"
+              alt=""
               class="gif-trigger-cue gif-play-icon"
             >
           </button>
@@ -316,23 +318,23 @@
             <div class="feature-card">
               <div class="image-wrapper">
                 <img
-                  src="assets/youtube-feed.webp?v=1"
-                  alt="A typical YouTube feed"
+                  src="assets/youtube-feed.webp?v=1" width="510" height="494" loading="lazy"
+                  alt="Blurred video recommendations in a YouTube feed"
                   class="img-fluid mb-3 blurred-image"
                 />
               </div>
 
-              <h3 class="section-title mt-2">
+              <h2 class="section-title mt-2 h3">
                 Bye, bye algorithms
-              </h3>
+              </h2>
 
               <p>
                 YouTube is overwhelming—but with Visor, you are in charge. Kids discover what looks fun and you decide what makes the cut. No ads, no rabbit holes. It's just a better way to watch.
               </p>
 
               <p>
-                <a href="/blog" target="_blank" rel="noopener noreferrer">
-                  Learn more...
+                <a href="/blog-post-6.html">
+                  Why YouTube keeps kids watching
                 </a>
               </p>
             </div>
@@ -356,47 +358,47 @@
 
             <!-- Pills -->
             <div class="pill-item">
-              <img src="assets/star.webp?v=1" alt="Popular" class="pill-icon normal">
+              <img src="assets/star.webp?v=1" width="35" height="36" alt="" class="pill-icon normal">
               Popular
             </div>
 
             <div class="pill-item">
-              <img src="assets/paintpalette.webp?v=1" alt="Art" class="pill-icon normal">
+              <img src="assets/paintpalette.webp?v=1" width="38" height="32" alt="" class="pill-icon normal">
               Art
             </div>
 
             <div class="pill-item">
-              <img src="assets/atom.webp?v=1" alt="Science and Tech" class="pill-icon normal">
+              <img src="assets/atom.webp?v=1" width="34" height="38" alt="" class="pill-icon normal">
               Science and Tech
             </div>
 
             <div class="pill-item">
-              <img src="assets/sportscourt.webp?v=1" alt="Sports & Fitness" class="pill-icon normal">
+              <img src="assets/sportscourt.webp?v=1" width="42" height="29" alt="" class="pill-icon normal">
               Sports & Fitness
             </div>
 
             <div class="pill-item">
-              <img src="assets/wrench.and.screwdriver.webp?v=1" alt="DIY & Crafts" class="pill-icon normal">
+              <img src="assets/wrench.and.screwdriver.webp?v=1" width="37" height="38" alt="" class="pill-icon normal">
               DIY & Crafts
             </div>
 
             <div class="pill-item">
-              <img src="assets/face.smiling.webp?v=1" alt="Comedy" class="pill-icon normal">
+              <img src="assets/face.smiling.webp?v=1" width="32" height="32" alt="" class="pill-icon normal">
               Comedy
             </div>
 
             <div class="pill-item">
-              <img src="assets/music.note.webp?v=1" alt="Music" class="pill-icon normal">
+              <img src="assets/music.note.webp?v=1" width="19" height="32" alt="" class="pill-icon normal">
               Music
             </div>
 
             <div class="pill-item">
-              <img src="assets/gamecontroller.webp?v=1" alt="Gaming" class="pill-icon normal">
+              <img src="assets/gamecontroller.webp?v=1" width="46" height="29" alt="" class="pill-icon normal">
               Gaming
             </div>
 
             <div class="pill-item">
-              <img src="assets/film.webp?v=1" alt="Entertainment" class="pill-icon normal">
+              <img src="assets/film.webp?v=1" width="37" height="29" alt="" class="pill-icon normal">
               Entertainment
             </div>
 
@@ -628,8 +630,8 @@
 
       <div class="image-wrapper center mt-5">
         <img
-          src="assets/hero-alt.webp?v=1"
-          alt="Center Image"
+          src="assets/hero-alt.webp?v=1" width="527" height="532" loading="lazy"
+          alt=""
           class="alt-image"
         >
       </div>
@@ -662,13 +664,7 @@
   <!-- Footer -->
   <div id="footer-container"></div>
 
-  <script>
-    fetch('footer.html')
-      .then(response => response.text())
-      .then(data => {
-        document.getElementById('footer-container').innerHTML = data;
-      });
-  </script>
+  <script src="footer.js" defer></script>
 
   <div id="analytics-container"></div>
 
@@ -685,56 +681,6 @@
       clone.setAttribute('aria-hidden', 'true');
 
       track.appendChild(clone);
-    });
-  </script>
-
-  <!-- Gif animations -->
-  <script>
-    document.querySelectorAll('.gif-player').forEach(player => {
-      const image = player.querySelector('.gif-image');
-      const trigger = player.querySelector('.gif-trigger');
-
-      const gif = image.dataset.gif;
-      const preview = image.dataset.preview;
-      const duration = parseInt(player.dataset.duration, 10);
-
-      // Preload GIF so first playback doesn't flash
-      const preloadedGif = new Image();
-      preloadedGif.src = gif;
-
-      trigger.addEventListener('click', () => {
-        // Prevent restarting while already playing
-        if (player.classList.contains('is-playing')) return;
-
-        player.classList.add('is-playing');
-
-        // Start GIF
-        image.src = gif;
-
-        // Return to preview and interaction cue
-        setTimeout(() => {
-          image.src = preview;
-          player.classList.remove('is-playing');
-        }, duration);
-      });
-    });
-  </script>
-
-  <!-- Fade in observer -->
-  <script>
-    const revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.20
-    });
-
-    document.querySelectorAll('.reveal').forEach(element => {
-      revealObserver.observe(element);
     });
   </script>
 
