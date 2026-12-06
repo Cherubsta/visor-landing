@@ -944,6 +944,13 @@ p {
   text-align: left; /* ensure headings align left everywhere */
 }
 
+.footer .footer-credit {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 .footer ul,
 .footer p,
 .footer a {
