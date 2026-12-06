@@ -27,79 +27,11 @@
   <link rel="stylesheet" href="main.css">
   <link rel="icon" href="assets/favicon.ico" sizes="32x32" type="image/x-icon">
 
-  <!-- GA and click-listener -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9EXKLJZ9NN"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-9EXKLJZ9NN');
-  </script>
-  <script>
-    document.addEventListener('DOMContentLoaded', function(){
-      document.querySelectorAll('a.cta-btn').forEach(btn => {
-        btn.addEventListener('click', function(){
-          gtag('event','download_click',{
-            event_category:'CTA',
-            event_label:this.href,
-            CTA_location:this.getAttribute('data-location')||'unknown'
-          });
-        });
-      });
-    });
-  </script>
 
   <!-- SEO Structured Data: FAQ Page -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What is Visor?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Visor is a parental control app designed to help families manage video content. It allows parents to approve or un-approve channels, ensuring a safe, curated viewing experience."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How does Visor work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Parents create an account for their family. Family members have a separate viewer for watching approved channels. They can explore more content through their own profiles and request new channels for review."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is Visor free to use?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "You can try Visor for free. Premium features may require a subscription."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What platforms does Visor support?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Visor is available on iOS devices and is optimized for family use. Support for Android is planned for future updates."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How can I contact support?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "You can reach the support team by emailing team@gotvisor.com. We're here to help!"
-        }
-      }
-    ]
-  }
-  </script>
 </head>
 <body>
+  <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to content</a>
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg">
       <div class="container">
@@ -111,6 +43,7 @@
       </div>
   </nav>
 
+  <main id="main-content" tabindex="-1">
   <!-- Header Section -->
   <header class="hero-section">
       <h1 class="mt-5">Frequently Asked Questions</h1>
@@ -133,7 +66,8 @@
             </h2>
             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1">
               <div class="accordion-body">
-                  Visor is a parental control app designed to help families manage video content. It allows parents to approve or un-approve channels, ensuring a safe, curated viewing experience.
+                  Visor is an app for iPhone and iPad that helps families choose which YouTube channels their kids can watch. With Visor Premium, parents can approve and remove channels from each child’s list.
+                  <p class="mt-2 mb-0">If your kids are outgrowing YouTube Kids, <a href="/youtube-kids-alternative">compare Visor and YouTube Kids</a> to see how each handles channel approvals.</p>
               </div>
             </div>
           </div>
@@ -146,7 +80,7 @@
             </h2>
             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2">
               <div class="accordion-body">
-                  Parents create an account for their family. Family members have a separate viewer for watching approved channels. They can explore more content through their own profiles and request new channels for review. Ready to get started? <a href="/blog-post-5.html">Build a “Yes” list</a>.
+                  Parents create an account for their family. Family members have a separate viewer for watching <a href="/youtube-approved-channels">parent-approved YouTube channels</a>. They can explore more content through their own profiles and request new channels for review. Ready to get started? <a href="/blog/build-a-youtube-whitelist/">Build a “Yes” list</a>.
               </div>
             </div>
           </div>
@@ -159,7 +93,7 @@
             </h2>
             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3">
               <div class="accordion-body">
-                  You can try Visor for free. Premium features may require a subscription.</a>.
+                  Visor is free to download. Visor Premium includes channel approvals, ad-free viewing, and Week in Review, which shows watch time and channels watched within Visor. Eligible users can try Premium free for one week. In the U.S., it’s $1.99 per month or $14.99 per year.
               </div>
             </div>
           </div>
@@ -172,7 +106,9 @@
             </h2>
             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4">
               <div class="accordion-body">
-                  Visor is available on iOS devices and is optimized for family use. Support for Android is planned for future updates.
+                  Visor is available for iPhone and iPad.
+                  <p class="mt-2 mb-2">See how to <a href="/safe-youtube-for-kids">set up safer YouTube viewing on iPhone and iPad</a>.</p>
+                  <p class="mb-0">For device settings, our guides cover <a href="/blog/youtube-parental-controls-iphone-ipad/">setting up YouTube parental controls</a> and <a href="/blog/block-youtube-app-for-kids/">restricting the regular YouTube app</a>.</p>
               </div>
             </div>
           </div>
@@ -198,17 +134,19 @@
   <!-- Section 4: Call to Action -->
   <section class="whitebackground-section py-5" id="download">
     <div class="container text-center mb-2">
-      <h2 class="mb-2">Try Visor Free for a Week</h2>
+      <h2 class="mb-2">Try Visor Premium</h2>
       <p class="hero-paragraph mx-auto mb-2">
-           Take control of your family’s viewing experience and see the difference it makes. Enjoy peace of mind and creative exploration.
+           Download Visor for free. Eligible users can try Visor Premium free for one week.
       </p>
       <a href="https://apps.apple.com/app/id6744246412" class="cta-btn" data-location="faq_cta">Download the App</a>
     </div>
   </section>
 
+  </main>
+
   <!-- Footer -->
   <div id="footer-container"></div>
-  <script src="footer.js" defer></script>
+  <script src="/footer.js?v=3" defer data-ga-page-view></script>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

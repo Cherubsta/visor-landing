@@ -20,6 +20,22 @@ a:hover {
   background-color: transparent !important; /* No background change */
 }
 
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1080;
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  color: #484848;
+  border: 2px solid currentColor;
+  border-radius: 0.25rem;
+}
+
+.skip-link:hover {
+  background: #fff !important;
+}
+
 p {
   text-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.05); /* Extremely subtle shadow */
 }
@@ -120,6 +136,16 @@ p {
   margin-bottom: 20px;
   line-height: 1.2;
 }
+
+.blog-article-hero {
+  padding-inline: 20px;
+}
+
+.blog-article-hero h1 {
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
 .hero-title-wrap {
   position: relative;
 }
@@ -171,8 +197,8 @@ p {
 
 .hero-sticker2 {
   position: absolute;
-  bottom: calc(100% - 10px);
-  left: calc(100% + 5px);
+  bottom: calc(100% - 15px);
+  left: calc(100% + 8px);
   transform: translateX(-50%) rotate(-8deg);
   width: 2.4em;
   line-height: 0;
@@ -571,6 +597,12 @@ p {
   margin-bottom: 40px;
 }
 
+.graybackground-section .behind-name-heading h2 {
+  font-size: min(1.75rem, calc(1.3rem + 0.6vw));
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
 .whitebackground-section h2 {
   font-size: 2.2rem;
   font-weight: 800;
@@ -639,16 +671,41 @@ p {
   overflow: hidden;
 }
 
+.testimonials-grid:not(.is-animated) .testimonials-row {
+  overflow-x: auto;
+}
+
+.testimonials-grid:not(.is-animated) .testimonials-group[aria-hidden="true"] {
+  display: none;
+}
+
+.testimonial-motion-toggle {
+  border: 1px solid currentColor;
+  border-radius: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  color: inherit;
+  background: transparent;
+  font-size: 0.875rem;
+}
+
 /* Moving strip containing two identical groups */
 .testimonials-track {
   display: flex;
   width: max-content;
   gap: 0;
+}
+
+.testimonials-grid.is-animated .testimonials-track {
   will-change: transform;
 
   animation-name: testimonialsMoveLeft;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
+}
+
+.testimonials-grid.is-paused .testimonials-track,
+.testimonials-row:focus-within .testimonials-track {
+  animation-play-state: paused;
 }
 
 /* Different speeds keep the rows from looking synchronized */
@@ -732,8 +789,8 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .testimonials-track {
-    animation: none;
+  .testimonials-grid.is-animated .testimonials-track {
+    animation-name: none;
   }
 }
 
@@ -880,7 +937,7 @@ p {
 }
 
 /* Headings & link alignment */
-.footer h5 {
+.footer .footer-heading {
   font-weight: 700;
   font-size: 1rem;
   margin-bottom: 10px;
@@ -993,6 +1050,11 @@ p {
   list-style-type: disc;
 }
 
+/* Keep article jump links below the sticky navigation bar. */
+.blog-section-anchor {
+  scroll-margin-top: 5.5rem;
+}
+
 /* Blog navigation links */
 .blog-nav-section {
   background-color: #f8f9fa;
@@ -1018,6 +1080,13 @@ p {
   }
 }
 
+@media (max-width: 359px) {
+  .recommendations-article .graybackground-section h2 {
+    font-size: 1.85rem;
+    overflow-wrap: break-word;
+  }
+}
+
 /* Interactive GIF player */
 .gif-player {
   position: relative;
@@ -1026,6 +1095,10 @@ p {
   border-radius: 16px;
   line-height: 0;
   cursor: pointer;
+}
+
+.blog-demo .gif-player {
+  width: min(100%, 245px);
 }
 
 .gif-player .demo-gif {

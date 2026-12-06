@@ -1,0 +1,276 @@
+.product-brand {
+  color: #595959;
+  font-size: 1.1rem;
+  font-weight: 800;
+  padding: 0.35rem 0;
+}
+
+.product-brand img {
+  width: auto;
+  height: 36px;
+}
+
+.product-section {
+  padding-block: clamp(3.25rem, 7vw, 6rem);
+}
+
+.product-hero {
+  padding-top: clamp(2rem, 5vw, 4rem);
+}
+
+.product-title,
+.product-heading {
+  color: #333;
+  text-wrap: balance;
+}
+
+.product-title {
+  font-size: clamp(2.4rem, 4.6vw, 3.65rem);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1.07;
+  margin-bottom: 1.25rem;
+}
+
+.product-heading {
+  font-size: clamp(1.95rem, 3.5vw, 3rem);
+}
+
+.product-lead {
+  color: #484848;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.product-hero .feature-label,
+.product-prose a,
+.product-faq a {
+  color: #FF6B6B;
+}
+
+.product-prose a,
+.product-faq a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.product-hero-image {
+  max-width: min(100%, 41rem);
+}
+
+.product-download {
+  width: 148px;
+  height: auto;
+}
+
+.product-tint {
+  background: #fff3df;
+}
+
+.product-prose {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.product-illustration {
+  max-width: min(70%, 16rem);
+}
+
+.product-intro {
+  max-width: 42rem;
+}
+
+.product-intro + .row,
+.product-intro + .product-benefits {
+  margin-top: 1.75rem;
+}
+
+.product-steps li {
+  border-bottom: 1px solid #eadfcd;
+  padding: 1rem 0 1rem 0.5rem;
+}
+
+.product-steps li::marker {
+  color: #FF6B6B;
+  font-weight: 900;
+}
+
+.product-steps h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.product-steps p {
+  margin-bottom: 0;
+}
+
+.product-demo .demo-gif,
+.product-demo .explore-image {
+  max-width: 245px;
+}
+
+.product-hero .demo-gif {
+  max-width: clamp(12.5rem, 26vw, 16rem);
+}
+
+.product-comparison,
+.product-role-comparison {
+  max-width: 56rem;
+}
+
+.product-role-card {
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.product-role-card h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.product-role-card li + li {
+  margin-top: 0.3rem;
+}
+
+.product-role-card li::marker {
+  color: #2F855A;
+}
+
+.product-comparison-frame {
+  overflow: hidden;
+  background-color: #fff;
+  border: 1px solid #eadfcd;
+  border-radius: 0.9rem;
+}
+
+.product-comparison table {
+  width: 100%;
+  table-layout: fixed;
+}
+
+.product-comparison th,
+.product-comparison td {
+  padding: 0.85rem clamp(0.5rem, 2vw, 1.15rem);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.product-comparison th:first-child {
+  width: 31%;
+}
+
+.product-comparison thead {
+  background-color: #fffaf2;
+}
+
+.product-comparison tr > :last-child {
+  background-color: #eef7ee;
+}
+
+.product-comparison tbody tr {
+  border-top: 1px solid #eadfcd;
+}
+
+.product-comparison-notes {
+  font-size: 0.95rem;
+}
+
+.article-comparison-wide .product-comparison-frame {
+  overflow-x: auto;
+}
+
+@media (max-width: 575px) {
+  .product-comparison table {
+    font-size: 0.875rem;
+  }
+
+  .article-comparison table {
+    table-layout: auto;
+  }
+
+  .article-comparison th:first-child {
+    width: auto;
+  }
+
+  .article-comparison th,
+  .article-comparison td {
+    padding-inline: 0.4rem;
+    overflow-wrap: normal;
+  }
+}
+
+@media (max-width: 359px) {
+  .article-comparison {
+    margin-inline: -0.5rem;
+  }
+
+  .article-comparison-wide {
+    margin-inline: -1.125rem;
+  }
+}
+
+.product-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-width: 54rem;
+}
+
+.product-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #fff;
+  border: 1px solid #eadfcd;
+  border-radius: 0.9rem;
+  font-weight: 750;
+  padding: 0.85rem 1rem;
+}
+
+.product-benefits li::before {
+  content: "";
+  flex: 0 0 1.2rem;
+  height: 1.2rem;
+  background-color: #2F855A;
+  mask: url('assets/checkbox.svg') center / contain no-repeat;
+}
+
+@media (max-width: 359px) {
+  .product-benefits {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) {
+  .product-benefits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.product-faq {
+  max-width: 48rem;
+}
+
+.product-faq details {
+  background: #fff;
+  border: 1px solid #eadfcd;
+  border-radius: 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.product-faq summary {
+  cursor: pointer;
+  font-weight: 800;
+  padding: 1rem 1.15rem;
+}
+
+.product-faq summary::marker {
+  color: #FF6B6B;
+}
+
+.product-faq p {
+  margin: 0;
+  padding: 0 1.15rem 1.15rem;
+}
