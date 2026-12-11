@@ -106,12 +106,12 @@
   margin-bottom: 0;
 }
 
-.product-demo .demo-gif,
+.product-demo .gif-player,
 .product-demo .explore-image {
   max-width: 245px;
 }
 
-.product-hero .demo-gif {
+.product-hero .gif-player {
   max-width: clamp(12.5rem, 26vw, 16rem);
 }
 

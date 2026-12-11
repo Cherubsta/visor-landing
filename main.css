@@ -372,16 +372,9 @@ p {
 }
 
 .demo-gif {
-  max-width: 310px;
   width: 100%;
   height: auto;
   border-radius: 16px;
-}
-
-@media (max-width: 576px) {
-  .demo-gif {
-    max-width: 300px;
-  }
 }
 
 .image-wrapper {
@@ -1098,14 +1091,22 @@ p {
 .gif-player {
   position: relative;
   display: inline-block;
+  width: 100%;
+  max-width: 310px;
   overflow: hidden;
   border-radius: 16px;
   line-height: 0;
   cursor: pointer;
 }
 
+@media (max-width: 576px) {
+  .gif-player {
+    max-width: 300px;
+  }
+}
+
 .blog-demo .gif-player {
-  width: min(100%, 245px);
+  max-width: 245px;
 }
 
 .gif-player .demo-gif {
