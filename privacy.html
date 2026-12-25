@@ -47,92 +47,69 @@
     <header class="terms-header">
         <div class="container">
             <h1>Privacy Policy</h1>
-            <p>Your privacy is important to us. This policy explains how we collect, use, and share your data.</p>
+            <p>How Visor handles parent and child information in the app and on the website.</p>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <div class="container col-md-10 col-lg-8 my-5">
-        
-        <!-- 1. Introduction -->
+    <main class="container col-md-10 col-lg-8 my-5">
         <section class="terms-section">
-            <h2>1. Introduction</h2>
-            <p>Welcome to Visor (“we,” “us,” or “our”). This Privacy Policy describes how we handle the personal information of users (“you,” “your,” or “user”) who access or use our application and related services (collectively, the “Service”). By using the Service, you agree to the collection and use of information in accordance with this policy.</p>
+            <h2>Who this policy covers</h2>
+            <p>Rainbox Studio operates Visor, an iPhone and iPad app that lets parents and legal guardians manage which YouTube channels their children can watch and see viewing activity within Visor. This policy explains how the app and our website, gotvisor.com, handle information. Children use a profile set up by a parent or legal guardian and enter an access code provided by that adult. They do not create a separate Visor account.</p>
         </section>
 
-        <!-- 2. Information We Collect -->
         <section class="terms-section">
-            <h2>2. Information We Collect</h2>
-            <p>We may collect the following types of information from you:</p>
+            <h2>Information about parents and guardians</h2>
+            <p>Parents use Sign in with Apple to sign into Visor. We use the sign-in information to identify the parent’s account, connect it to the profiles the parent manages, and make the account available when the parent returns. We store the email address Apple returns in CloudKit, including an Apple relay address if the parent chooses Hide My Email.</p>
+            <p>Visor uses a waitlist to manage sign-ups if YouTube API capacity runs low. If a parent submits a waitlist choice, Visor can save their email address in a separate CloudKit record, including when they decline to join.</p>
+            <p>Apple processes subscription purchases. Visor stores whether Premium access is active on the parent’s account so it can make the corresponding features available.</p>
+            <p>If you contact us, we receive the contact details and information you choose to include and use them to respond. Please keep children’s personal information out of ordinary support messages.</p>
+        </section>
+
+        <section class="terms-section">
+            <h2>Children’s information and how we use it</h2>
             <ul>
-                <li><strong>Account Information:</strong> When you create an account, we may collect your email address, name, and other relevant information required to set up and maintain your account.</li>
-                <li><strong>Usage Data:</strong> We collect information about how you interact with our app, such as the features used, videos approved, and access codes generated.</li>
-                <li><strong>Device Information:</strong> We may collect information about your device, including IP address, operating system, and app version to help us diagnose technical issues and improve the Service.</li>
-                <li><strong>Third-Party Platform Data:</strong> When integrating with third-party streaming services (e.g., YouTube, Vimeo), we may access certain account or playlist information with your consent, as required by those services.</li>
+                <li><strong>Profile and access information.</strong> A parent enters a child’s name and age. Both fields sync through CloudKit with the child’s profile. We use the profile to distinguish children within a family. An access code connects a child’s device to the profile the parent set up.</li>
+                <li><strong>Channel activity.</strong> We record requests for channels, approved channels, and favorites. We use this information to show parents what children have requested and to let children find their approved or favorite content in Visor.</li>
+                <li><strong>Viewing progress and activity.</strong> We record viewing progress and daily activity within Visor. This lets the app remember viewing progress and gives parents reports, including Week in Review, about time spent watching and channels watched within Visor. Week in Review provides channel-level summaries of in-app activity.</li>
+                <li><strong>Searches.</strong> When someone searches for a channel, Visor sends the search text to Google through the YouTube Data API to return results. Please avoid entering personal information in a search.</li>
             </ul>
+            <p>A parent’s Apple sign-in and a child’s access code serve as account and profile access controls.</p>
         </section>
 
-        <!-- 3. How We Use Your Information -->
         <section class="terms-section">
-            <h2>3. How We Use Your Information</h2>
-            <p>We use your information for the following purposes:</p>
-            <ul>
-                <li><strong>Service Operation:</strong> To provide, maintain, and improve our Service, including managing content approvals and user access.</li>
-                <li><strong>Personalization:</strong> To tailor the viewing experience, such as recommending or filtering content based on your settings.</li>
-                <li><strong>Communication:</strong> To send you important updates or respond to inquiries, including customer support messages.</li>
-                <li><strong>Analytics:</strong> To analyze usage trends, track user activities, and gather demographic data to improve the user experience.</li>
-                <li><strong>Compliance:</strong> To comply with legal obligations, protect our rights, and ensure the security of the Service.</li>
-            </ul>
+            <h2>Services that process information</h2>
+            <p><strong>Apple.</strong> Sign in with Apple handles parent sign-in. Visor uses SwiftData on devices and Apple’s CloudKit service to store and synchronize information. Apple may receive connection information when the app communicates with its services. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></p>
+            <p>Some account and family records are stored in CloudKit’s public database. Under the current access settings, some of those records can be read outside the family they belong to.</p>
+            <p><strong>Google and YouTube.</strong> Visor uses YouTube API Services to look up content and an embedded YouTube player to play it. Google receives search text when the app submits a query. When the player loads or plays a video, YouTube may receive connection information, such as an IP address, along with browser or device information, the video being loaded, and playback interactions. Google’s privacy policy describes its handling of information. The player can serve YouTube content, including ads where YouTube provides them. Your device connects to YouTube through the player, so using Visor can involve both Visor’s and Google’s data practices. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
         </section>
 
-        <!-- 4. Sharing and Disclosure -->
         <section class="terms-section">
-            <h2>4. Sharing and Disclosure</h2>
-            <p>We may share your information in the following circumstances:</p>
-            <ul>
-                <li><strong>Service Providers:</strong> We share data with trusted vendors who assist us in operating our Service (e.g., hosting, analytics). These providers are contractually obligated to maintain the confidentiality of your data.</li>
-                <li><strong>Legal Requirements:</strong> We may disclose your information if required by law, legal process, or to protect our rights and the safety of others.</li>
-                <li><strong>Business Transfers:</strong> If we are involved in a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction.</li>
-            </ul>
+            <h2>Information from visiting gotvisor.com</h2>
+            <p>Our website uses Google Analytics to measure visits on certain pages and interactions such as clicks to the App Store. The homepage uses Meta Pixel to report visits to Meta. These website services may receive browser or device information, identifiers, connection information, and events associated with visits or interactions. The tags can use cookies or similar browser technologies. <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></p>
         </section>
 
-        <!-- 5. Data Security -->
-        <section class="terms-section">
-            <h2>5. Data Security</h2>
-            <p>We implement security measures designed to protect your information from unauthorized access or disclosure. However, no internet-based service is completely secure, and we cannot guarantee the absolute security of your information.</p>
+        <section class="terms-section" id="childrens-privacy">
+            <h2>Children’s privacy and COPPA</h2>
+            <p>The U.S. Children’s Online Privacy Protection Act (COPPA) protects personal information collected online from children under 13. Visor’s child profiles are managed by a parent or legal guardian. The sections above explain what information is collected when children use Visor and how Visor and its service providers use it.</p>
+            <p>A parent or legal guardian can ask to review or receive the personal information associated with their child’s Visor profile, ask for deletion, or tell us to stop collecting or using the child’s personal information. To make a request, email <a href="mailto:support@gotvisor.com">support@gotvisor.com</a>. Send your own contact information and a brief description of the request. Please leave out the child’s access code, Apple credentials, and identity documents. We will explain how to verify that you are authorized to act for the child and how we can respond. For a request that covers an entire parent account and family, tell us that in your message.</p>
         </section>
 
-        <!-- 6. Children's Privacy -->
         <section class="terms-section">
-            <h2>6. Children’s Privacy</h2>
-            <p>Our Service may be accessed by users aged 5 and older, and any child using the Service must do so under the supervision and permissions set by a parent or guardian. If you believe we have unintentionally collected personal information from a child without appropriate consent, please contact us at <a href="mailto:support@gotvisor.com">support@gotvisor.com</a>.</p>
+            <h2>How long information is kept</h2>
+            <p>Visor keeps profile information and saved channel choices to support the profile and its settings. Viewing progress helps a child resume playback, and recent viewing activity supports the reports parents see in the app. Visor does not currently apply a fixed deletion schedule across all stored copies. Deleting an account or profile in the app may leave related information in place. For help with an account or child profile deletion, contact us through the process above.</p>
         </section>
 
-        <!-- 7. International Users -->
         <section class="terms-section">
-            <h2>7. International Users</h2>
-            <p>Your information may be transferred to and stored on servers located outside of your country of residence, where privacy laws may not be as protective as those in your jurisdiction. By using our Service, you consent to the transfer of your information to such facilities.</p>
+            <h2>Changes and contact</h2>
+            <p>We will post updates to this policy here. When the law requires direct notice or new parental consent for a change to children’s data practices, we will follow that process before applying the change.</p>
+            <address>
+                <strong>Operator</strong> Omar Hijaz (Rainbox Studio)<br>
+                <strong>Mailing address</strong> 5 Verndale St., Brookline, MA 02446<br>
+                <strong>Telephone</strong> <a href="tel:+18045647985">804-564-7985</a><br>
+                <strong>Email</strong> <a href="mailto:support@gotvisor.com">support@gotvisor.com</a>
+            </address>
         </section>
-
-        <!-- 8. Your Rights -->
-        <section class="terms-section">
-            <h2>8. Your Rights</h2>
-            <p>Depending on where you live, you may have the right to access, correct, or delete your personal information, as well as object to or restrict certain data processing activities. To submit a request, please contact us at <a href="mailto:support@gotvisor.com">support@gotvisor.com</a>. We will respond in accordance with applicable laws.</p>
-        </section>
-
-        <!-- 9. Updates to This Policy -->
-        <section class="terms-section">
-            <h2>9. Updates to This Policy</h2>
-            <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes via the Service or by email. Your continued use of the Service after any changes become effective indicates your acceptance of the updated Privacy Policy.</p>
-        </section>
-
-        <!-- 10. Contact Us -->
-        <section class="terms-section">
-            <h2>10. Contact Us</h2>
-            <p>If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at <a href="mailto:support@gotvisor.com">support@gotvisor.com</a>.</p>
-        </section>
-        
-    </div>
+    </main>
 
     <!-- Footer -->
     <div id="footer-container"></div>
