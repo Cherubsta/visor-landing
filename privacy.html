@@ -59,8 +59,8 @@
 
         <section class="terms-section">
             <h2>Information about parents and guardians</h2>
-            <p>Parents use Sign in with Apple to sign into Visor. We use the sign-in information to identify the parent’s account, connect it to the profiles the parent manages, and make the account available when the parent returns. We store the email address Apple returns in CloudKit, including an Apple relay address if the parent chooses Hide My Email.</p>
-            <p>Visor uses a waitlist to manage sign-ups if YouTube API capacity runs low. If a parent submits a waitlist choice, Visor can save their email address in a separate CloudKit record, including when they decline to join.</p>
+            <p>Parents use Sign in with Apple to sign in to Visor. Visor stores the account identifier Apple provides to recognize returning parents and connect them to the profiles they manage. The updated app does not request or store a parent’s name or email address as part of sign-in and no longer includes a waitlist.</p>
+            <p>Older versions may have saved a parent’s name or email address in CloudKit, including an Apple relay address if they chose Hide My Email. Older versions may also have saved a parent’s email address and waitlist choice in a separate CloudKit record, including when they declined to join. These details may still be present in records created by older versions.</p>
             <p>Apple processes subscription purchases. Visor stores whether Premium access is active on the parent’s account so it can make the corresponding features available.</p>
             <p>If you contact us, we receive the contact details and information you choose to include and use them to respond. Please keep children’s personal information out of ordinary support messages.</p>
         </section>
