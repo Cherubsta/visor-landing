@@ -1,5 +1,9 @@
 /*main.css*/
 
+:root {
+  color-scheme: light only;
+}
+
 body {
   font-family: 'Nunito', sans-serif;
   margin: 0;
